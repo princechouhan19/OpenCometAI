@@ -2,9 +2,11 @@
 
 <img src="assets/icons/icon128.png" alt="OpenComet" width="96"/>
 
-# OpenComet-SIH
+# Open Comet
 
 **A browser agent that removes sensitive content from the screen before any model sees it.**
+
+<a href="https://www.producthunt.com/products/open-comet?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-open-comet-2" target="_blank" rel="noopener noreferrer"><img alt="Open Comet - Privacy-first AI browser agent with on-device PII redaction | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1334957&amp;theme=light&amp;t=1795896212591"></a>
 
 [![version](https://img.shields.io/badge/version-1.32.0-F0883E?style=flat-square&labelColor=0B1220)](docs/changelog/INDEX.md)
 [![ci](https://github.com/princechouhan19/OpenCometAI/actions/workflows/ci.yml/badge.svg)](https://github.com/princechouhan19/OpenCometAI/actions/workflows/ci.yml)
@@ -13,7 +15,18 @@
 [![tests](https://img.shields.io/badge/tests-55%20passing-3FB950?style=flat-square&labelColor=0B1220)](test)
 [![runtime](https://img.shields.io/badge/inference-on--device-8A2BE2?style=flat-square&labelColor=0B1220)](#how-the-privacy-contract-works)
 
-Smart India Hackathon 2026 · Problem Statement #26171 · On-device visual perception for light-weight browser agents
+Built over the past 1 year on the problem statement given by **ISRO** in **Smart India Hackathon 2026** (Problem Statement #26171 · On-device visual perception for light-weight browser agents)
+
+<br/>
+
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Chrome MV3](https://img.shields.io/badge/Chrome_MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=fff)](https://developer.chrome.com/docs/extensions/mv3/intro/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=fff)](https://nodejs.org/)
+[![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=fff)](https://webassembly.org/)
+[![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=fff)](https://onnxruntime.ai/)
+[![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=fff)](https://developers.google.com/mediapipe)
+[![Transformers.js](https://img.shields.io/badge/Transformers.js-FFD21E?style=flat-square&logo=huggingface&logoColor=000)](https://huggingface.co/docs/transformers.js)
+[![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=fff)](https://ollama.com/)
 
 </div>
 
@@ -21,7 +34,7 @@ Smart India Hackathon 2026 · Problem Statement #26171 · On-device visual perce
 
 ---
 
-OpenComet-SIH is a Chrome extension that drives a browser from a task description
+Open Comet is a Chrome extension that drives a browser from a task description
 and never transmits the raw screen. Faces, credential fields, and text PII are
 detected and redacted locally, in the offscreen document, before a single byte
 leaves the device. The model receives a sanitised screenshot, sanitised DOM text,
@@ -327,4 +340,4 @@ MediaPipe Tasks-Vision (Apache-2.0), ONNX Runtime Web (MIT), Tesseract.js
 
 [![Star History Chart](https://api.star-history.com/svg?repos=princechouhan19/OpenCometAI&type=Date)](https://star-history.com/#princechouhan19/OpenCometAI&Date)
 
-<div align="center"><sub><a href="#opencomet-sih">Back to top</a></sub></div>
+<div align="center"><sub><a href="#open-comet">Back to top</a></sub></div>
