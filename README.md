@@ -6,7 +6,7 @@
 
 **A browser agent that removes sensitive content from the screen before any model sees it.**
 
-<a href="https://www.producthunt.com/products/open-comet?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-open-comet-2" target="_blank" rel="noopener noreferrer"><img alt="Open Comet - Privacy-first AI browser agent with on-device PII redaction | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1334957&amp;theme=light&amp;t=1795896212591"></a>
+<a href="https://www.producthunt.com/products/open-comet?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-open-comet" target="_blank" rel="noopener noreferrer"><img alt="Open Comet - The autonomous AI browser agent for deep research & tasks | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1122274&amp;theme=light&amp;t=1776092361967"></a>
 
 [![version](https://img.shields.io/badge/version-1.32.0-F0883E?style=flat-square&labelColor=0B1220)](docs/changelog/INDEX.md)
 [![ci](https://github.com/princechouhan19/OpenCometAI/actions/workflows/ci.yml/badge.svg)](https://github.com/princechouhan19/OpenCometAI/actions/workflows/ci.yml)
